@@ -1,0 +1,22 @@
+[package]
+name = "eplus"
+version = "1.1.0"
+edition = "2024"
+authors = ["hansan"]
+license = "MIT"
+description = "`eplus` 提供 `#[derive(Epp)]` 派生宏,为**无字段(unit)枚举**生成带标签的辅助方法"
+repository = "https://github.com/funtoy/eplus"
+
+
+[lib]
+name = "eplus"
+proc-macro = true
+
+[dependencies]
+quote = "1"
+syn = { version = "2", features = ["full"] }
+darling = "0.23"
+
+[dev-dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
